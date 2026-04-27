@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Base de datos (si no quieres subir rankings)
+ranking.db
+
+# Otros
+.vscode/
+*.log
